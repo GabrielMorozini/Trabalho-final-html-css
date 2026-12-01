@@ -36,20 +36,19 @@
             <section name="user" class="user-session">
                 <aside name="user-profile">
                     <img name="profile-photo"
-                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnGeLxI1Utnro-eFtkMGsD7vtxibaXRZoswmblEDb1dQ&s"
+                        src="https://imgs.search.brave.com/dcR9te0sQCv3PgpRMVkmx60scideCHUzkppy8Af20kA/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pLnBp/bmltZy5jb20vb3Jp/Z2luYWxzLzJmLzk3/L2I4LzJmOTdiOGJh/MDc2ZDBjMGUwMTRj/ZjU4NDRhOWE1N2Ex/LmpwZw"
                         alt="Foto do usuário">
                     <a href="#">⌄</a>
                     <ul class="user-menu">
-                        <li>meus dados</li>
-                        <li>mudar senha</li>
-                        <li>sair</li>
+                        <li><a href="#">meus dados</a></li>
+                        <li><a href="#">mudar senha</a></li>
+                        <li><a href="#">sair</a></li>
                     </ul>
                 </aside>
             </section>
         </nav>
     </section>
 
-    <!--Hero section-->
     <header class="hero">
         <h1>
             <span class="title-top">O Fluxo do</span>
@@ -87,7 +86,7 @@
                 </li>
                 <li>
                     <a href="#">
-                        <img src="assets/code-2.webp" alt="">
+                        <img src="assets/code.svg" alt="">
                         <h5>Extreme Programming</h5>
                     </a>
                 </li>
@@ -164,8 +163,8 @@
                     <span class="step-marker">2</span>
                     <article class="content-sections">
                         <h3>2. Engenharia Extrema (XP)</h3>
-                        <div class="split">
-                            <div class="split-text">
+                        <section class="split">
+                            <article class="split-text">
                                 <p>A Extreme Programming (XP) é uma abordagem ágil que visa melhorar a qualidade do
                                     software e a capacidade de resposta a mudanças. Baseia-se em valores como
                                     comunicação, simplicidade, feedback e coragem para criar software de alta
@@ -196,9 +195,9 @@
                                         <label for="xp-feedback">Feedback Contínuo</label>
                                     </article>
                                 </section>
-                            </div>
+                            </article>
                             <img src="assets/Programação XP em Equipe.png" alt="Programação XP em equipe">
-                        </div>
+                        </section>
                     </article>
                 </li>
 
@@ -251,7 +250,7 @@
                     <span class="step-marker">5</span>
                     <article class="content-sections">
                         <h3>5. Métricas e Benefícios da Adoção</h3>
-                        <div class="table-wrapper">
+                        <article class="table-wrapper">
                             <table class="metrics-table">
                                 <thead>
                                     <tr>
@@ -288,7 +287,7 @@
                                     </tr>
                                 </tbody>
                             </table>
-                        </div>
+                        </article>
                     </article>
                 </li>
 
@@ -297,8 +296,8 @@
                     <span class="step-marker">6</span>
                     <article class="content-sections">
                         <h3>6. Dúvidas Frequentes</h3>
-                        <div class="faq-block">
-                            <div class="faq-list">
+                        <section class="faq-block">
+                            <article class="faq-list">
                                 <details>
                                     <summary>Qual a diferença entre Scrum e XP?</summary>
                                     <p>O Scrum organiza o trabalho em Sprints e papéis; o XP foca em práticas técnicas,
@@ -324,9 +323,9 @@
                                     <p>Comece pelo Scrum para organizar o time e depois adote TDD e integração contínua
                                         aos poucos.</p>
                                 </details>
-                            </div>
-                            <img class="faq-image" src="assets/faq-ilustracao.png" alt="Ilustração de dúvidas">
-                        </div>
+                            </article>
+                            <img class="faq-image" src="assets/duvidas.png" alt="Ilustração de dúvidas">
+                        </section>
                     </article>
                 </li>
 
@@ -335,13 +334,13 @@
                     <span class="step-marker">7</span>
                     <article class="content-sections">
                         <h3>7. Fale Conosco</h3>
-                        <div class="contact-block">
-                            <div class="contact-info">
-                                <div class="contact-icon"><i class="fa-regular fa-envelope"></i></div>
+                        <section class="contact-block">
+                            <article class="contact-info">
+                                <i class="fa-regular fa-envelope contact-icon"></i>
                                 <h4>Tem alguma dúvida ou sugestão?</h4>
                                 <p>Nossa equipe está pronta para ajudar você a evoluir na sua jornada de aprendizado.
                                 </p>
-                            </div>
+                            </article>
 
                             <form class="contact-form" action="#" method="post">
                                 <input type="text" name="nome" placeholder="Nome Completo" required>
@@ -379,11 +378,10 @@
                                     <i class="fa-regular fa-paper-plane"></i> Enviar Mensagem
                                 </button>
                             </form>
-                        </div>
+                        </section>
                     </article>
                 </li>
             </ol>
-
             <!-- Desafio -->
             <section class="challenge" id="desafio">
                 <article>
@@ -397,23 +395,23 @@
     </section>
 
     <footer>
-        <div class="footer-grid">
+        <section class="footer-grid">
             <section class="footer-brand">
-                <div class="footer-logo">
+                <article class="footer-logo">
                     <img src="assets/logo.png" alt="Logo">
                     <article>
                         <h2>DevMastery</h2>
                         <h4>EDU</h4>
                     </article>
-                </div>
+                </article>
                 <p>Plataforma educacional para desenvolvedores que querem dominar as metodologias modernas de
                     desenvolvimento de software.</p>
-                <div class="socials">
+                <section class="socials">
                     <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
                     <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
                     <a href="#" aria-label="Discord"><i class="fa-brands fa-discord"></i></a>
                     <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
-                </div>
+                </section>
             </section>
 
             <section class="footer-col">
@@ -454,12 +452,12 @@
                     <button type="submit" aria-label="Assinar"><i class="fa-solid fa-chevron-right"></i></button>
                 </form>
             </section>
-        </div>
+        </section>
 
-        <div class="footer-bottom">
+        <article class="footer-bottom">
             <p>© 2024 DevMastery EDU. Todos os direitos reservados.</p>
             <p><a href="#">Política de Privacidade</a> <span>|</span> <a href="#">Termos de Uso</a></p>
-        </div>
+        </article>
     </footer>
 </body>
 
