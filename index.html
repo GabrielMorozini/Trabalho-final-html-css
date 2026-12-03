@@ -8,6 +8,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bree+Serif&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="src/css/style.css">
     <link rel="shortcut icon" href="assets/logo.png" type="image/x-icon">
     <title>DevMastery</title>
@@ -15,41 +16,45 @@
 
 <body>
 
-    <!--Top menu-->
-    <section name="top-menu" class="navigation-top-menu">
-        <aside name="logo" class="show-logo">
-            <img src="assets/logo.png" alt="Logo">
+    <header class="navigation-top-menu">
+        <a href="#" class="show-logo">
+            <img src="assets/logo.png" alt="Logo DevMastery">
             <article class="logo-text">
                 <h2>DevMastery</h2>
                 <h4>EDU</h4>
             </article>
-        </aside>
-        <nav>
-            <ul name="nav-items" class="nav-items">
-                <li><img src="assets/planning.png" alt="Planejamento">Planejamento</li>
-                <li><img src="assets/analysis.png" alt="Análise">Análise</li>
-                <li><img src="assets/design.png" alt="Design">Design</li>
-                <li><img src="assets/implement.png" alt="Implementação">Implementação</li>
-                <li><img src="assets/FAQ.png" alt="FAQ">FAQ</li>
-                <li><img src="assets/contact.png" alt="Contato">Contato</li>
-            </ul>
-            <section name="user" class="user-session">
-                <aside name="user-profile">
-                    <img name="profile-photo"
-                        src="https://imgs.search.brave.com/dcR9te0sQCv3PgpRMVkmx60scideCHUzkppy8Af20kA/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pLnBp/bmltZy5jb20vb3Jp/Z2luYWxzLzJmLzk3/L2I4LzJmOTdiOGJh/MDc2ZDBjMGUwMTRj/ZjU4NDRhOWE1N2Ex/LmpwZw"
-                        alt="Foto do usuário">
-                    <a href="#">⌄</a>
-                    <ul class="user-menu">
-                        <li><a href="#">meus dados</a></li>
-                        <li><a href="#">mudar senha</a></li>
-                        <li><a href="#">sair</a></li>
-                    </ul>
-                </aside>
-            </section>
-        </nav>
-    </section>
+        </a>
 
-    <header class="hero">
+        <nav aria-label="Principal">
+            <ul class="nav-items">
+                <li><a href="#"><img src="assets/planning.png" alt="">Planejamento</a></li>
+                <li><a href="#"><img src="assets/analysis.png" alt="">Análise</a></li>
+                <li><a href="#"><img src="assets/design.png" alt="">Design</a></li>
+                <li><a href="#"><img src="assets/implement.png" alt="">Implementação</a></li>
+                <li><a href="#"><img src="assets/FAQ.png" alt="">FAQ</a></li>
+                <li><a href="#"><img src="assets/contact.png" alt="">Contato</a></li>
+            </ul>
+        </nav>
+
+        <div class="user-session">
+            <button type="button" class="user-menu-toggle" popovertarget="user-menu"
+                aria-label="Abrir menu do usuário">
+                <img src="https://imgs.search.brave.com/dcR9te0sQCv3PgpRMVkmx60scideCHUzkppy8Af20kA/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pLnBp/bmltZy5jb20vb3Jp/Z2luYWxzLzJmLzk3/L2I4LzJmOTdiOGJh/MDc2ZDBjMGUwMTRj/ZjU4NDRhOWE1N2Ex/LmpwZw"
+                    alt="Foto do usuário">
+                <span class="arrow">⌄</span>
+            </button>
+
+            <nav class="user-menu" id="user-menu" popover aria-label="Menu do usuário">
+                <ul>
+                    <li><a href="#">meus dados</a></li>
+                    <li><a href="#">mudar senha</a></li>
+                    <li><a href="#" class="logout">sair</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
         <h1>
             <span class="title-top">O Fluxo do</span>
             <strong class="dev">Desenvolvimento</strong>
@@ -57,67 +62,69 @@
             <span class="title-bottom">Moderno</span>
         </h1>
         <section class="hero-cards">
-            <aside class="hero-card">
+            <article class="hero-card">
                 <img src="assets/layer-icon.png" alt="">
                 <article>
                     <h4>Dominando Z-index</h4>
                     <p>Aprenda o poder do posicionamento e empilhamento de elementos.</p>
                 </article>
-            </aside>
-            <aside class="hero-card">
+            </article>
+            <article class="hero-card">
                 <img src="assets/cube icon.png" alt="">
                 <article>
                     <h4>Camada Inferior</h4>
                     <p>Esta camada está na camada mais baixa (z-index: 0).</p>
                 </article>
-            </aside>
-        </section>
-    </header>
-
-    <section name="main-content" class="main-content">
-        <aside class="navigation-side-menu">
-            <h3>Navegação</h3>
-            <ul>
-                <li class="active">
-                    <a href="#">
-                        <img src="assets/home.png" alt="">
-                        <h5>Scrum</h5>
-                    </a>
-                </li>
-                <li>
-                    <a href="#">
-                        <img src="assets/code.svg" alt="">
-                        <h5>Extreme Programming</h5>
-                    </a>
-                </li>
-                <li>
-                    <a href="#">
-                        <img src="assets/BDT-icon.svg" alt="">
-                        <h5>BDD</h5>
-                    </a>
-                </li>
-                <li>
-                    <a href="#">
-                        <img src="assets/TDD-icon.svg" alt="">
-                        <h5>TDD</h5>
-                    </a>
-                </li>
-            </ul>
-            <hr>
-            <article class="side-action">
-                <h3>AÇÃO</h3>
-                <a href="#desafio">
-                    <img src="assets/help.svg" alt="">
-                    <h5>Começar Quiz</h5>
-                </a>
             </article>
+        </section>
+    </section>
 
-            <article class="side-tip">
-                <i class="fa-solid fa-graduation-cap"></i>
+    <section class="main-content">
+        <aside class="navigation-side-menu">
+            <nav aria-label="Seções">
+                <h3>Navegação</h3>
+                <ul>
+                    <li class="active">
+                        <a href="#">
+                            <img src="assets/home.png" alt="">
+                            <h5>Scrum</h5>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <img src="assets/code.svg" alt="">
+                            <h5>Extreme Programming</h5>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <img src="assets/BDT-icon.svg" alt="">
+                            <h5>BDD</h5>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <img src="assets/TDD-icon.svg" alt="">
+                            <h5>TDD</h5>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+            <hr>
+            <section class="side-action">
+                <h3>AÇÃO</h3>
+                <button type="button" popovertarget="quiz-dialog">
+                    <img src="assets/help.svg" alt="">
+                    <span>Começar Quiz</span>
+                </button>
+            </section>
+
+            <section class="side-tip">
+                <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
                 <h5>Aprenda na prática</h5>
                 <p>Domine as metodologias modernas de desenvolvimento de software com exemplos reais e exercícios
                     práticos.</p>
-            </article>
+            </section>
         </aside>
 
         <main>
@@ -132,27 +139,39 @@
                             incrementais e colaboração contínua. Ele se baseia em ciclos curtos (Sprints) que permitem
                             adaptação rápida às mudanças e maior transparência para todos.</p>
 
-                        <section class="contents-block">
+                        <input type="radio" name="scrum" id="slide-1" checked>
+                        <input type="radio" name="scrum" id="slide-2">
+                        <input type="radio" name="scrum" id="slide-3">
+
+                        <section class="contents-block" aria-label="Conceitos do Scrum">
                             <article class="block">
+                                <label for="slide-3" class="seta" aria-label="Slide anterior">&lt;</label>
                                 <img src="assets/storage.svg" alt="">
-                                <article>
+                                <article class="block-text">
                                     <h4>Product Backlog</h4>
                                     <p>A lista priorizada de funcionalidades e requisitos do produto.</p>
                                 </article>
+                                <label for="slide-2" class="seta" aria-label="Próximo slide">&gt;</label>
                             </article>
+
                             <article class="block">
+                                <label for="slide-1" class="seta" aria-label="Slide anterior">&lt;</label>
                                 <img src="assets/refresh.svg" alt="">
-                                <article>
+                                <article class="block-text">
                                     <h4>Sprint</h4>
                                     <p>Iterações de tempo fixo (geralmente 2-4 semanas).</p>
                                 </article>
+                                <label for="slide-3" class="seta" aria-label="Próximo slide">&gt;</label>
                             </article>
+
                             <article class="block">
+                                <label for="slide-2" class="seta" aria-label="Slide anterior">&lt;</label>
                                 <img src="assets/two-user.svg" alt="">
-                                <article>
+                                <article class="block-text">
                                     <h4>Daily Scrum</h4>
                                     <p>Reunião diária de 15 min para sincronizar o time.</p>
                                 </article>
+                                <label for="slide-1" class="seta" aria-label="Próximo slide">&gt;</label>
                             </article>
                         </section>
                     </article>
@@ -169,32 +188,32 @@
                                     software e a capacidade de resposta a mudanças. Baseia-se em valores como
                                     comunicação, simplicidade, feedback e coragem para criar software de alta
                                     qualidade.</p>
-                                <section class="contents-block-2">
-                                    <article class="block-2">
+                                <ul class="contents-block-2">
+                                    <li class="block-2">
                                         <input type="checkbox" id="xp-par" checked>
                                         <label for="xp-par">Programação em Par</label>
-                                    </article>
-                                    <article class="block-2">
+                                    </li>
+                                    <li class="block-2">
                                         <input type="checkbox" id="xp-testes" checked>
                                         <label for="xp-testes">Testes Automatizados</label>
-                                    </article>
-                                    <article class="block-2">
+                                    </li>
+                                    <li class="block-2">
                                         <input type="checkbox" id="xp-integracao" checked>
                                         <label for="xp-integracao">Integração Contínua</label>
-                                    </article>
-                                    <article class="block-2">
+                                    </li>
+                                    <li class="block-2">
                                         <input type="checkbox" id="xp-refatoracao" checked>
                                         <label for="xp-refatoracao">Refatoração</label>
-                                    </article>
-                                    <article class="block-2">
+                                    </li>
+                                    <li class="block-2">
                                         <input type="checkbox" id="xp-simplicidade" checked>
                                         <label for="xp-simplicidade">Simplicidade</label>
-                                    </article>
-                                    <article class="block-2">
+                                    </li>
+                                    <li class="block-2">
                                         <input type="checkbox" id="xp-feedback" checked>
                                         <label for="xp-feedback">Feedback Contínuo</label>
-                                    </article>
-                                </section>
+                                    </li>
+                                </ul>
                             </article>
                             <img src="assets/Programação XP em Equipe.png" alt="Programação XP em equipe">
                         </section>
@@ -206,7 +225,7 @@
                     <span class="step-marker">3</span>
                     <article class="content-sections">
                         <h3>3. Behavior-Driven Development (BDD)</h3>
-                        <section class="contents-block-3">
+                        <article class="contents-block-3">
                             <p>BDD é uma prática que alinha o desenvolvimento de software com as necessidades do
                                 negócio, usando uma linguagem ubíqua. Testes são escritos em linguagem natural,
                                 facilitando a comunicação entre desenvolvedores e stakeholders.</p>
@@ -215,7 +234,7 @@
                                 <p><strong>Quando</strong> ele acessa o painel principal</p>
                                 <p><strong>Então</strong> ele deve ver o resumo das suas atividades</p>
                             </article>
-                        </section>
+                        </article>
                     </article>
                 </li>
 
@@ -231,12 +250,12 @@
                                 <h4>Red</h4>
                                 <p>Escreva um teste que falha.</p>
                             </article>
-                            <i class="fa-solid fa-arrow-right-long"></i>
+                            <i class="fa-solid fa-arrow-right-long" aria-hidden="true"></i>
                             <article class="block-4">
                                 <h4>Green</h4>
                                 <p>Escreva o código mínimo para passar no teste.</p>
                             </article>
-                            <i class="fa-solid fa-arrow-right-long"></i>
+                            <i class="fa-solid fa-arrow-right-long" aria-hidden="true"></i>
                             <article class="block-4">
                                 <h4>Refactor</h4>
                                 <p>Melhore o código mantendo os testes passando.</p>
@@ -250,7 +269,7 @@
                     <span class="step-marker">5</span>
                     <article class="content-sections">
                         <h3>5. Métricas e Benefícios da Adoção</h3>
-                        <article class="table-wrapper">
+                        <figure class="table-wrapper">
                             <table class="metrics-table">
                                 <thead>
                                     <tr>
@@ -265,29 +284,29 @@
                                         <td>Taxa de Entrega</td>
                                         <td>45%</td>
                                         <td>92%</td>
-                                        <td class="gain"><i class="fa-solid fa-arrow-up"></i> 104%</td>
+                                        <td class="gain"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i> 104%</td>
                                     </tr>
                                     <tr>
                                         <td>Defeitos em Produção</td>
                                         <td>28%</td>
                                         <td>5%</td>
-                                        <td class="gain"><i class="fa-solid fa-arrow-down"></i> 82%</td>
+                                        <td class="gain"><i class="fa-solid fa-arrow-down" aria-hidden="true"></i> 82%</td>
                                     </tr>
                                     <tr>
                                         <td>Satisfação do Cliente</td>
                                         <td>65%</td>
                                         <td>96%</td>
-                                        <td class="gain"><i class="fa-solid fa-arrow-up"></i> 48%</td>
+                                        <td class="gain"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i> 48%</td>
                                     </tr>
                                     <tr>
                                         <td>Tempo de Resposta</td>
                                         <td>14 dias</td>
                                         <td>3 dias</td>
-                                        <td class="gain"><i class="fa-solid fa-arrow-down"></i> 79%</td>
+                                        <td class="gain"><i class="fa-solid fa-arrow-down" aria-hidden="true"></i> 79%</td>
                                     </tr>
                                 </tbody>
                             </table>
-                        </article>
+                        </figure>
                     </article>
                 </li>
 
@@ -297,7 +316,7 @@
                     <article class="content-sections">
                         <h3>6. Dúvidas Frequentes</h3>
                         <section class="faq-block">
-                            <article class="faq-list">
+                            <section class="faq-list">
                                 <details>
                                     <summary>Qual a diferença entre Scrum e XP?</summary>
                                     <p>O Scrum organiza o trabalho em Sprints e papéis; o XP foca em práticas técnicas,
@@ -323,7 +342,7 @@
                                     <p>Comece pelo Scrum para organizar o time e depois adote TDD e integração contínua
                                         aos poucos.</p>
                                 </details>
-                            </article>
+                            </section>
                             <img class="faq-image" src="assets/duvidas.png" alt="Ilustração de dúvidas">
                         </section>
                     </article>
@@ -335,12 +354,12 @@
                     <article class="content-sections">
                         <h3>7. Fale Conosco</h3>
                         <section class="contact-block">
-                            <article class="contact-info">
-                                <i class="fa-regular fa-envelope contact-icon"></i>
+                            <aside class="contact-info">
+                                <i class="fa-regular fa-envelope contact-icon" aria-hidden="true"></i>
                                 <h4>Tem alguma dúvida ou sugestão?</h4>
                                 <p>Nossa equipe está pronta para ajudar você a evoluir na sua jornada de aprendizado.
                                 </p>
-                            </article>
+                            </aside>
 
                             <form class="contact-form" action="#" method="post">
                                 <input type="text" name="nome" placeholder="Nome Completo" required>
@@ -375,13 +394,14 @@
                                 </label>
 
                                 <button class="full send" type="submit">
-                                    <i class="fa-regular fa-paper-plane"></i> Enviar Mensagem
+                                    <i class="fa-regular fa-paper-plane" aria-hidden="true"></i> Enviar Mensagem
                                 </button>
                             </form>
                         </section>
                     </article>
                 </li>
             </ol>
+
             <!-- Desafio -->
             <section class="challenge" id="desafio">
                 <article>
@@ -389,7 +409,9 @@
                     <p>Teste seus conhecimentos sobre as metodologias modernas e veja como está sua compreensão sobre
                         o assunto.</p>
                 </article>
-                <a href="#" class="challenge-btn"><i class="fa-solid fa-circle-question"></i> Começar Quiz</a>
+                <button type="button" class="challenge-btn" popovertarget="quiz-dialog">
+                    <i class="fa-solid fa-circle-question" aria-hidden="true"></i> Começar Quiz
+                </button>
             </section>
         </main>
     </section>
@@ -398,7 +420,7 @@
         <section class="footer-grid">
             <section class="footer-brand">
                 <article class="footer-logo">
-                    <img src="assets/logo.png" alt="Logo">
+                    <img src="assets/logo.png" alt="Logo DevMastery">
                     <article>
                         <h2>DevMastery</h2>
                         <h4>EDU</h4>
@@ -406,15 +428,15 @@
                 </article>
                 <p>Plataforma educacional para desenvolvedores que querem dominar as metodologias modernas de
                     desenvolvimento de software.</p>
-                <section class="socials">
+                <nav class="socials" aria-label="Redes sociais">
                     <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
                     <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
                     <a href="#" aria-label="Discord"><i class="fa-brands fa-discord"></i></a>
                     <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
-                </section>
+                </nav>
             </section>
 
-            <section class="footer-col">
+            <nav class="footer-col" aria-label="Estudantes">
                 <h4>Estudantes</h4>
                 <ul>
                     <li><a href="#">Cursos</a></li>
@@ -422,9 +444,9 @@
                     <li><a href="#">Portal do Aluno</a></li>
                     <li><a href="#">Trilhas de Aprendizado</a></li>
                 </ul>
-            </section>
+            </nav>
 
-            <section class="footer-col">
+            <nav class="footer-col" aria-label="Recursos">
                 <h4>Recursos</h4>
                 <ul>
                     <li><a href="#">Documentação</a></li>
@@ -432,9 +454,9 @@
                     <li><a href="#">Blog</a></li>
                     <li><a href="#">Tutoriais</a></li>
                 </ul>
-            </section>
+            </nav>
 
-            <section class="footer-col">
+            <nav class="footer-col" aria-label="Comunidade">
                 <h4>Comunidade</h4>
                 <ul>
                     <li><a href="#">Fórum</a></li>
@@ -442,7 +464,7 @@
                     <li><a href="#">Eventos</a></li>
                     <li><a href="#">Contribua</a></li>
                 </ul>
-            </section>
+            </nav>
 
             <section class="footer-col newsletter">
                 <h4>Newsletter</h4>
@@ -459,6 +481,42 @@
             <p><a href="#">Política de Privacidade</a> <span>|</span> <a href="#">Termos de Uso</a></p>
         </article>
     </footer>
+
+    <section id="quiz-dialog" class="quiz-dialog" popover role="dialog" aria-labelledby="quiz-title">
+        <form id="quiz-form" method="get" action="#desafio">
+            <h4 id="quiz-title">Começar Quiz</h4>
+
+            <label>
+                Tema
+                <select name="tema" required>
+                    <option value="" selected disabled>Selecione…</option>
+                    <option value="scrum">Scrum</option>
+                    <option value="xp">XP</option>
+                    <option value="bdd">BDD</option>
+                    <option value="tdd">TDD</option>
+                </select>
+            </label>
+
+            <label>
+                Nº de questões
+                <input type="number" name="qtd" min="3" max="20" value="5" required>
+            </label>
+
+            <label>
+                Nível
+                <select name="nivel">
+                    <option value="facil">Fácil</option>
+                    <option value="medio" selected>Médio</option>
+                    <option value="dificil">Difícil</option>
+                </select>
+            </label>
+
+            <article class="quiz-actions">
+                <button type="button" class="quiz-cancel" popovertarget="quiz-dialog" popovertargetaction="hide">Cancelar</button>
+                <button type="submit" class="quiz-start">Iniciar</button>
+            </article>
+        </form>
+    </section>
 </body>
 
 </html>
