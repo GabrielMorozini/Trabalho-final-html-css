@@ -186,13 +186,7 @@ h5 {
     box-shadow: 0 12px 30px var(--black-soft);
 }
 
-@supports (top: anchor(bottom)) {
-    .user-menu {
-        position-anchor: --user-toggle;
-        top: calc(anchor(bottom) + 10px);
-        right: anchor(right);
-    }
-}
+
 
 .user-menu ul {
     display: flex;
